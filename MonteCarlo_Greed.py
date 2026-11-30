@@ -1,10 +1,4 @@
 import pandas as pd
-from gallery_dl.util import true
-from kagglesdk.competitions.types.team import Team
-import random
-
-from six import moves
-
 import TurnTaker
 
 pokemon=pd.read_csv("pokemon/pokemonB&W.csv")
