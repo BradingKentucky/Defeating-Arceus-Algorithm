@@ -13,14 +13,16 @@ When the above inputs are put in, the algorithm run throughs TurnTaker's battle 
 An optimal soltuion would be a team of three pokemon who can consistently beat Arceus with the fewest turns possible. The score is what tracks this.
 
 ## Team responsibilites
-- Combs: Making TurnTaker class and third algorithm. Readme.md, some dataset cleanup, and slides
+- Lucas: Making TurnTaker class and thrid algorthim. Readme.md, some dataset cleanup, and slides
+- Canaan: Genetic Algorithm, slides
+- Melisa: Brute Force, slides
 
 ## Algorithms used
 1: Greedy Monte Carlo
 - This algorithm goes through individual battles against Aresus. Each battle contains 1 pokemon, and each pokemon does n battles. The amount of wins in n is divided by n. If the result of that is 1, then the pokemon is added to the team. Once 3 pokemon are selected, the algorithm ends. The reasoning behind this is, if 3 pokemon have a 100% win rate against god, then the team will win in the fewest amount of turns regardless of pokemon due to the collective strength of 3 100% pokemons.
 
 2: Genetic
-- template
+- This algorithm evolves whole teams of 3 Pokemon instead of testing Pokemon one at a time. It starts with 50 random teams. Each team fights Arceus 10 times and gets a fitness score: wins are worth more the fewer turns they take, and losses are scored by how much of Arceus's HP was removed. The best teams are picked as parents (tournament selection of 3), combined (crossover) and randomly changed (mutation: a member is replaced or two members swap places), and the top 2 teams carry over unchanged. This repeats for up to 40 generations, or stops early if the best team doesn't improve for 15 generations.
 
 3: Brute Force
 - template
