@@ -1,7 +1,7 @@
 # To run the Monte Carlo Greedy Algo
 in command line, type one of the two commands 
 
-      python .\MonteCarlo_Greed.py
+    python .\MonteCarlo_Greed.py
       python3 .\MonteCarlo_Greed.py
     
 if you want to see compute time aswell (for windows) type one of the two commands
