@@ -29,6 +29,10 @@ An optimal solution would be a team of three pokemon who can consistently beat A
 
 ## Running yourself
 simply download the python files, and follow run instructions in RunningAlgos.md
+make sure you have the following modules downloaded:
+  
+  random, pandas, math
+Install them with *python -m pip install package-name*
 
 ## Results
 Algorithms are evaluated based on the team's collective scores (all pokemone's individual scores are added together and divided by team number). Results for genetic can be found in results.txt, results for Greedy Monte Carlo are displayed in terminal after script is ran.
