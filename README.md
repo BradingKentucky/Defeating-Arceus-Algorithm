@@ -28,7 +28,7 @@ An optimal soltuion would be a team of three pokemon who can consistently beat A
 - template
 
 ## Running yourself
-simply download the python files, and follow run instructions in runalgos.md
+simply download the python files, and follow run instructions in RunningAlgos.md
 
 ## Results
 Algorithms are evaluated based on the team's collective scores (all pokemone's individual scores are added together and divided by team number). Results can be found in results.txt. 
