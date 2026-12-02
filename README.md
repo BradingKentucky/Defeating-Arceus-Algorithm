@@ -31,7 +31,7 @@ An optimal soltuion would be a team of three pokemon who can consistently beat A
 simply download the python files, and follow run instructions in RunningAlgos.md
 
 ## Results
-Algorithms are evaluated based on the team's collective scores (all pokemone's individual scores are added together and divided by team number). Results can be found in results.txt. 
+Algorithms are evaluated based on the team's collective scores (all pokemone's individual scores are added together and divided by team number). Results for genetic can be found in results.txt, results for Greedy Monte Carlo are displayed in terminal after script is ran.
 
 ## Generative AI
 ChatGPT was used in bug testing and advice on programming logic and why MinMan wasn't a good choice, Along with what algorithm it actually was, in the Monte Carlo Greedy Algorithm.
