@@ -10,7 +10,7 @@ When the above inputs are put in, the algorithm run throughs TurnTaker's battle 
 - Defender's total health minus damage. Automatically changing the defender's health.
 - After every battle, the pokemon obtain a score based off how well they did.
 
-An optimal soltuion would be a team of three pokemon who can consistently beat Arceus with the fewest turns possible. The score is what tracks this.
+An optimal solution would be a team of three pokemon who can consistently beat Arceus with the fewest turns possible, while retaining the highest health against Arceus. The score is what tracks this.
 
 ## Team responsibilites
 - Lucas: Making TurnTaker class and thrid algorthim. Readme.md, some dataset cleanup, and slides
