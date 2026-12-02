@@ -34,11 +34,26 @@ make sure you have the following modules downloaded:
   random, pandas, math
 Install them with *python -m pip install package-name*
 
+## Sample Run
+```
+Python .\BruteForce.py
+```
+```
+Loading pokemon...
+Usable pokemon: 143
+Checking every team...
+Teams checked: 4060
+Best team: ['Vanilluxe', 'Garbodor', 'Sawk']
+Win rate: 100.0 %
+Average turns to win: 1.0
+BruteForce MinMax: ['Vanilluxe', 'Garbodor', 'Sawk'], Average score of team: -0.9331
+```
 ## Results
 Algorithms are evaluated based on the team's collective scores (all pokemone's individual scores are added together and divided by team number). Results for genetic can be found in results.txt, results for Greedy Monte Carlo are displayed in terminal after script is ran.
 
 ## Generative AI
 ChatGPT was used in bug testing and advice on programming logic and why MinMan wasn't a good choice, Along with what algorithm it actually was, in the Monte Carlo Greedy Algorithm.
+ChatGPT gave some advice on writing code
 
 ## Dataset
 We'll get our data from the Kaggle dataset "ultimate-pokmon-dataset-2025"
