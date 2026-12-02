@@ -30,9 +30,12 @@ An optimal solution would be a team of three pokemon who can consistently beat A
 ## Running yourself
 simply download the python files, and follow run instructions in RunningAlgos.md
 make sure you have the following modules downloaded:
+
+### Dependencies 
   
-  random, pandas, math
-Install them with *python -m pip install package-name*
+```random, pandas, math```
+
+Install them with ```python -m pip install package-name```
 
 ## Sample Run
 ```
