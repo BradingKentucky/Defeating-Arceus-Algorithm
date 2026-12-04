@@ -25,7 +25,7 @@ An optimal solution would be a team of three pokemon who can consistently beat A
 - This algorithm evolves whole teams of 3 Pokemon instead of testing Pokemon one at a time. It starts with 50 random teams. Each team fights Arceus 10 times and gets a fitness score: wins are worth more the fewer turns they take, and losses are scored by how much of Arceus's HP was removed. The best teams are picked as parents (tournament selection of 3), combined (crossover) and randomly changed (mutation: a member is replaced or two members swap places), and the top 2 teams carry over unchanged. This repeats for up to 40 generations, or stops early if the best team doesn't improve for 15 generations.
 
 3: Brute Force
-- template
+- This algorithm checks every team of 3 Pokemon from a shortlist instead of guessing. It keeps the 30 Pokemon that deal the most damage before fainting, then tries all 4,060 teams of 3. Each team is scored with MinMax, where Arceus picks whichever target hurts us most for up to 6 turns, and teams that can not beat the top 10 are skipped early. The top 10 teams then fight 200 random battles in every attack order, and the one with the fastest wins and most remaining HP is chosen. It isn't guaranteed to be the best team, since it only searches the 30 shortlisted Pokemon.
 
 ## Running yourself
 simply download the python files, and follow run instructions in RunningAlgos.md
@@ -52,11 +52,13 @@ Average turns to win: 1.0
 BruteForce MinMax: ['Vanilluxe', 'Garbodor', 'Sawk'], Average score of team: -0.9331
 ```
 ## Results
-Algorithms are evaluated based on the team's collective scores (all pokemone's individual scores are added together and divided by team number). Results for genetic can be found in results.txt, results for Greedy Monte Carlo are displayed in terminal after script is ran.
+Algorithms are evaluated based on the team's collective scores (all pokemon's individual scores are added together and divided by team number). Results for genetic can be found in results.txt, results for Greedy Monte Carlo are displayed in terminal after script is ran.
 
 ## Generative AI
 ChatGPT was used in bug testing and advice on programming logic and why MinMan wasn't a good choice, Along with what algorithm it actually was, in the Monte Carlo Greedy Algorithm.
 ChatGPT gave some advice on writing code
+
+Claude AI was also used in debugging and coding help for the brute force algorithm. It help understand programming challenges that came up.
 
 ## Dataset
 We'll get our data from the Kaggle dataset "ultimate-pokmon-dataset-2025"
