@@ -14,6 +14,12 @@ in command line, type
 
       python .\GeneticAlgo.py
 
+# To run the Brute Force Algorithm
+in command line, type
+
+      python .\BruteForce.py
+      python3 .\BruteForce.py
+
 # Missing a Module?
 if you get the error
 
